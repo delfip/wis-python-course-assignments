@@ -13,3 +13,4 @@ Each assignment lives in its own folder, with a `README.md` explaining what I di
 - [day02](day02/) – GitHub issues, installing Python, and a "Hello World" program
 - [day03](day03/) – TPM normalization of RNA-seq read counts
 - [day04](day04/) – Flask web interface for the TPM calculator, and tests for it (day 5 assignment)
+- [day06](day06/) – New feature: compare groups (log2 fold change, up/down genes)
