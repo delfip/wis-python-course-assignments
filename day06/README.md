@@ -92,5 +92,5 @@ I fixed the test by adding a second gene.
 
 ## Issues I opened on other students' repositories
 
-- Sarah Borni: <!-- TODO: link -->
-- Daniel Geller Zhornist: <!-- TODO: link -->
+- Sarah Borni: https://github.com/sarahbrnai/Course-assignment/issues/1
+- Daniel Geller Zhornist: https://github.com/danigeller/python-coursework/issues/1
